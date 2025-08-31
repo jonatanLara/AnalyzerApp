@@ -1,22 +1,23 @@
-Crear el ejecutable:
+# Empaquetado rápido (PyInstaller)
+
+## Instalar
 ```bash
-pyinstaller --onefile --windowed main.py
+pip install -r requirements.txt
+pip install pyinstaller
 ```
 
---onefile → genera un solo .exe.
-
---windowed → evita abrir consola negra extra (útil para apps Tkinter).
-
-El .exe se generará en la carpeta:
+## Windows
 ```bash
-dist/main.exe
+pyinstaller --onefile --windowed --name RutaAnalyzer --icon assets/favicon.ico --add-data "assets\favicon.ico;assets" --add-data "assets\banner.png;assets" src/main.py
 ```
 
-(Opcional) Personalizar icono:
+## macOS
+Genera un `.icns` (opcional):
 ```bash
-pyinstaller --onefile --windowed --icon=="D:\Documentos\@Python\longitud_ruta\icono.ico" main.py
+sips -s format icns assets/banner.png --out assets/app.icns
 ```
 
+Empaqueta:
 ```bash
-pyinstaller --onefile --windowed --icon=favicon.ico --add-data "favicon.ico;." main.py
+pyinstaller --onefile --windowed   --name RutaAnalyzer   --icon assets/app.icns   --add-data "assets/banner.png:assets"   --add-data "assets/favicon.ico:assets"   src/main.py
 ```

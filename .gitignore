@@ -1,3 +1,28 @@
+# Python
 __pycache__/
-main.spec
-RutaAnalyzerApp.zip
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual envs
+.venv/
+env/
+venv/
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Exports / temp
+*.xlsx
+*.csv
+*.log
