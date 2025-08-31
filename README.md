@@ -71,8 +71,5 @@ rows = scan("/ruta/a/carpeta", limit=260)
 # rows es una lista de dataclasses convertibles a dict: [r.to_row() for r in rows]
 ```
 
-## 🙌 Créditos
-Desarrollado por Jonatan Jair Lara Ortiz. Refactor por ChatGPT (estructura modular, exportadores, UI mejorada).
-
 ## 📄 Licencia
 MIT (ajústala si lo deseas).
